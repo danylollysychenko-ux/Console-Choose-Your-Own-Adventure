@@ -1,0 +1,123 @@
+[
+    {
+        "name": "Alice",
+        "ending": "Escaped safely",
+        "steps": [
+            {
+                "step_text": "You wake up in a dark forest.",
+                "choices": [
+                    "Follow the narrow path",
+                    "Climb a tree to look around"
+                ],
+                "choice": "Follow the narrow path"
+            },
+            {
+                "step_text": "You follow the path and find a small cottage.",
+                "choices": [
+                    "Knock on the door",
+                    "Walk past quietly"
+                ],
+                "choice": "Knock on the door"
+            },
+            {
+                "step_text": "An old woman opens the door and offers you shelter.",
+                "choices": [
+                    "Accept her offer",
+                    "Politely decline and leave"
+                ],
+                "choice": "Accept her offer"
+            }
+        ]
+    },
+    {
+        "name": "daniel",
+        "steps": [
+            {
+                "step_text": "You wake up in a dark forest.",
+                "choices": [
+                    "Follow the narrow path",
+                    "Climb a tree to look around"
+                ],
+                "choice": "Follow the narrow path"
+            },
+            {
+                "step_text": "You follow the path and find a small cottage.",
+                "choices": [
+                    "Knock on the door",
+                    "Walk past quietly"
+                ],
+                "choice": "Knock on the door"
+            },
+            {
+                "step_text": "An old woman opens the door and offers you shelter.",
+                "choices": [
+                    "Accept her offer",
+                    "Politely decline and leave"
+                ],
+                "choice": "Accept her offer"
+            }
+        ],
+        "ending": "Escaped safely"
+    },
+    {
+        "name": "1",
+        "steps": [
+            {
+                "step_text": "You wake up in a dark forest.",
+                "choices": [
+                    "Follow the narrow path",
+                    "Climb a tree to look around"
+                ],
+                "choice": "Follow the narrow path"
+            },
+            {
+                "step_text": "You follow the path and find a small cottage.",
+                "choices": [
+                    "Knock on the door",
+                    "Walk past quietly"
+                ],
+                "choice": "Knock on the door"
+            },
+            {
+                "step_text": "An old woman opens the door and offers you shelter.",
+                "choices": [
+                    "Accept her offer",
+                    "Politely decline and leave"
+                ],
+                "choice": "Accept her offer"
+            }
+        ],
+        "ending": "Escaped safely"
+    },
+    {
+        "name": "Daniel",
+        "steps": [
+            {
+                "step_text": "You wake up in a dark forest.",
+                "choices": [
+                    "Follow the narrow path",
+                    "Climb a tree to look around",
+                    "Follow the wide path"
+                ],
+                "choice": "Follow the wide path"
+            },
+            {
+                "step_text": "You follow the wide path and find a small house.",
+                "choices": [
+                    "Find help",
+                    "Continue walking"
+                ],
+                "choice": "Find help"
+            },
+            {
+                "step_text": "You found a villager.",
+                "choices": [
+                    "Ask for help",
+                    "Walk away"
+                ],
+                "choice": "Walk away"
+            }
+        ],
+        "ending": "Died"
+    }
+]
